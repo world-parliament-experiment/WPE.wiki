@@ -1,4 +1,5 @@
-![logo](https://world-parliament.org/assets/img/logo.png)# Welcome to the WPE wiki!
+![logo](https://world-parliament.org/assets/img/logo.png)# 
+# Welcome to the WPE wiki!
 
 
 This wiki is added as an additional element to the page [World Parliament Experiment](http://www.world-parliament.org/) to give the community the opportunity to make improvement proposals and edit them in a collaborative process.
